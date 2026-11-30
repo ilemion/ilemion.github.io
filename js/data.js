@@ -7,6 +7,18 @@
 // 每条记录：date 日期 / title 标题 / category 分类 / content 内容（支持 HTML）
 const learningLogs = [
   {
+    date: "2026-11-27",
+    title: "AIQMS · 统一评测口径",
+    category: "编程",
+    content: `
+      修正并发布 20 套合成测试资料。完成软件研究报告基线测试，生成并归档 5 份物理与机械性能测试报告。
+      <ul>
+        <li>整理 184 条逐项审阅记录，核对 11 项“不适用”判定，其中 2 项理由与原始资料不一致。</li>
+        <li>软件研究报告的自动评分与独立复评已采用同一套判定口径。</li>
+      </ul>
+    `
+  },
+  {
     date: "2026-11-26",
     title: "AIQMS · 锁定申报目录",
     category: "编程",
