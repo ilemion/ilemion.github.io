@@ -7,6 +7,18 @@
 // 每条记录：date 日期 / title 标题 / category 分类 / content 内容（支持 HTML）
 const learningLogs = [
   {
+    date: "2026-11-30",
+    title: "AIQMS · 双方案实测与缓存复盘",
+    category: "编程",
+    content: `
+      完成 5 个软件报告案例的共同基线与两套候选方案对照，15 次实验全部完成并归档。
+      <ul>
+        <li>另完成一份软件研究报告，最终稿通过三组交付校验。</li>
+        <li>该次运行中，9 次请求占未命中缓存输入的 65%；与历史运行相比，校验阶段贡献了约 59% 的新增未命中输入。</li>
+      </ul>
+    `
+  },
+  {
     date: "2026-11-27",
     title: "AIQMS · 统一评测口径",
     category: "编程",
