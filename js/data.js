@@ -7,6 +7,18 @@
 // 每条记录：date 日期 / title 标题 / category 分类 / content 内容（支持 HTML）
 const learningLogs = [
   {
+    date: "2026-12-02",
+    title: "AIQMS · 欧盟单文档跑通",
+    category: "编程",
+    content: `
+      跑通一个欧盟软件验证合成案例，基线与两套候选共 3 份报告均完成校验、独立评测和归档，最终保留基线。
+      <ul>
+        <li>本地 macOS 工作台验证了 35 个批次的读取，以及审阅决定和中欧候选的保存与回看。</li>
+        <li>整理了 20 个中国案例和 24 个欧盟案例。单文档迭代新版已推送，58 项相关回归检查通过。</li>
+      </ul>
+    `
+  },
+  {
     date: "2026-12-01",
     title: "AIQMS · 复用基线，合并分页",
     category: "编程",
