@@ -7,6 +7,17 @@
 // 每条记录：date 日期 / title 标题 / category 分类 / content 内容（支持 HTML）
 const learningLogs = [
   {
+    date: "2026-12-04",
+    title: "AIQMS · 核对经验检索",
+    category: "编程",
+    content: `
+      核对了经验检索的两种运行方式，确认现有说明与实验实际行为不一致。
+      <ul>
+        <li>检索组件已同步至仓库版本，文件一致性已核验；此次未验证检索行为是否改变。</li>
+      </ul>
+    `
+  },
+  {
     date: "2026-12-02",
     title: "AIQMS · 欧盟单文档跑通",
     category: "编程",
