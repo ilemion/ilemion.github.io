@@ -7,6 +7,18 @@
 // 每条记录：date 日期 / title 标题 / category 分类 / content 内容（支持 HTML）
 const learningLogs = [
   {
+    date: "2026-12-07",
+    title: "AIQMS · 固定目录，复测两案",
+    category: "编程",
+    content: `
+      隔离环境复测两份软件研究报告。两案完成取证、写作与校验，校验阶段未再整篇重写，正文与轨迹已归档。
+      <ul>
+        <li>相比上一轮同两案，总输入减少 22.1%，校验及收尾请求从 55 次降到 28 次。</li>
+        <li>独立复核仍发现章节对应和原件核对问题。正式环境未切换。</li>
+      </ul>
+    `
+  },
+  {
     date: "2026-12-04",
     title: "AIQMS · 核对经验检索",
     category: "编程",
